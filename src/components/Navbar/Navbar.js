@@ -26,7 +26,7 @@ const Navbar = () => {
           alt="Logo"
           className="logo"
         />
-        <p className="name">SANJAY NARUKULLA</p>
+        <p className="name">RACHAKONDA HEMA</p>
       </div>
 
       {/* Mobile Menu Icon */}
@@ -36,7 +36,7 @@ const Navbar = () => {
 
       {/* Navigation Links */}
       <div className={`nav-items menu ${isMobileMenuOpen ? "active" : ""}`}>
-        {["home", "about", "resume", "skills", "projects", "contact"].map(
+        {["home", "about", "resume", "skills", "certificates", "contact"].map(
           (section) => (
             <Link
               key={section}

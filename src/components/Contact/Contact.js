@@ -40,7 +40,7 @@ export default function Contact() {
               <Phone className="icon" />
               <div>
                 <h3>Call Me</h3>
-                <p>+91 8309761929</p>
+                <p>+91 96667 09246</p>
               </div>
             </div>
 
@@ -49,7 +49,7 @@ export default function Contact() {
               <Mail className="icon" />
               <div>
                 <h3>Email</h3>
-                <p>narukullasanjay@gmail.com</p>
+                <p>hemarachakonda03@gmail.com</p>
               </div>
             </div>
           </div>
@@ -66,7 +66,7 @@ export default function Contact() {
                 <input
                   type="hidden"
                   name="access_key"
-                  value="7b3804ef-484f-4a11-9bfb-d417b8df7599"
+                  value="063cee1e-4785-4240-9a91-a694d59d4f45"
                 />
                 {/* Name Input */}
                 <input
@@ -120,7 +120,7 @@ export default function Contact() {
         </div>
 
         {/* Footer Credit */}
-        <div className="credits">Designed by Sanjay Narukulla</div>
+        <div className="credits">Designed by Rachakonda Hema..</div>
       </div>
     </section>
   );

@@ -6,37 +6,49 @@ export default function Skills() {
   const { theme } = useContext(ThemeContext);
   const skills = [
     {
-      category: "Frontend",
+      category: "Data Science",
       items: [
-        { name: "React", level: 90 },
-        { name: "Next.js", level: 30 },
-        { name: "Tailwind CSS", level: 45 },
-        { name: "HTML5/CSS3", level: 95 },
+        { name: "Data Analysis", level: 90 },
+        { name: "Data Cleaning", level: 85 },
+        { name: "Data Visualization", level: 80 },
       ],
     },
     {
-      category: "Backend",
+      category: "Machine Learning",
       items: [
-        { name: "Node.js", level: 85 },
-        { name: "Express", level: 80 },
-        { name: "RESTful APIs", level: 95 },
+        { name: "Model Building", level: 80 },
+        { name: "Supervised Learning", level: 75 },
+        { name: "Unsupervised Learning", level: 70 },
       ],
     },
     {
-      category: "Database",
+      category: "Artificial Intelligence",
       items: [
-        { name: "PostgreSQL", level: 40 },
-        { name: "MongoDB", level: 80 },
-        { name: "MySQL", level: 70 },
-        { name: "SQLite", level: 70 },
+        { name: "AI Concepts", level: 75 },
+        { name: "Problem Solving with AI Techniques", level: 70 },
       ],
     },
     {
-      category: "DevOps",
+      category: "Tools & Libraries",
       items: [
-        { name: "Docker", level: 30 },
-        { name: "AWS", level: 55 },
-        { name: "Git", level: 70 },
+        { name: "Pandas", level: 90 },
+        { name: "NumPy", level: 85 },
+        { name: "Matplotlib", level: 80 },
+        { name: "Scikit-learn", level: 80 },
+      ],
+    },
+    {
+      category: "Programming Fundamentals",
+      items: [
+        { name: "Python", level: 95 },
+        { name: "SQL", level: 80 },
+      ],
+    },
+    {
+      category: "Soft Skills",
+      items: [
+        { name: "Critical Thinking", level: 85 },
+        { name: "Problem-Solving", level: 90 },
       ],
     },
   ];
@@ -47,7 +59,12 @@ export default function Skills() {
       className={`skills-section ${theme === "dark" ? "dark-theme" : ""}`}
     >
       <div className="skills-container">
-        <h2 className="skills-heading">Skills</h2>
+        <h2 
+          className="skills-heading"
+          style={{ color: '#fff', fontSize: '2.8rem', fontWeight: 700, letterSpacing: 1, textAlign: 'center', marginBottom: 32 }}
+        >
+          Skills
+        </h2>
 
         <div className="skills-grid">
           {skills.map((skillGroup) => (

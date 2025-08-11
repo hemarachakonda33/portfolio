@@ -4,7 +4,7 @@ import Home from "./components/Home/Home";
 import About from "./components/About/About";
 import Resume from "./components/Resume/Resume";
 import Skills from "./components/Skills/Skills";
-import Projects from "./components/Projects/Projects";
+import Certificates from "./components/Certificates/Certificates";
 import Contact from "./components/Contact/Contact";
 import ParticlesBackground from "./components/ParticlesBackground/ParticlesBackground";
 import "./App.css"
@@ -27,9 +27,9 @@ function App() {
       </section>
       <section id="skills">
         <Skills />
-      </section>
-      <section id="projects">
-        <Projects />
+        <section id="certificates">
+  <Certificates />
+</section>
       </section>
       <section id="contact">
         <Contact />

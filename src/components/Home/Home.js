@@ -15,14 +15,14 @@ const Home = () => {
         </span>
 
         <p className="name-display">
-          I'm <span className="highlight">Sanjay Narukulla</span>
+          I'm <span className="highlight">Rachakonda Hema</span>
         </p>
 
-        <p className="role-display">Full Stack Developer</p>
+        <p className="role-display">Data Science</p>
 
         <div className="button-group">
           <a
-            href="https://drive.google.com/file/d/1RxFlM3dcgMGiPjg6VHmwPQ3itkIAm5rF/view"
+            href="https://drive.google.com/file/d/1DIpo1HrZzCxtNru-Bh_4x3EhPJ-kOh-P/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="resume-button"
@@ -37,7 +37,7 @@ const Home = () => {
 
         <div className="social-links">
           <a
-            href="https://x.com/SanjayNarukulla?t=ySUPurzUxqHyLRwLgttsYQ&s=09"
+            href="https://x.com/HemaRachak69487"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Twitter"
@@ -46,7 +46,7 @@ const Home = () => {
           </a>
 
           <a
-            href="https://www.instagram.com/_sanjay14_/?hl=en"
+            href="https://www.instagram.com/xtreme_chanti/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -55,7 +55,7 @@ const Home = () => {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/narukulla-sanjay/"
+            href="https://www.linkedin.com/in/rachakonda-hema/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -64,7 +64,7 @@ const Home = () => {
           </a>
 
           <a
-            href="https://github.com/SanjayNarukulla"
+            href="https://github.com/hemarachakonda33"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
